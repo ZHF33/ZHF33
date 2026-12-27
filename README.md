@@ -120,7 +120,7 @@ Clear inputs and outputs, human review, traceable records, and measurable accept
 
 ## 从零到一学大模型
 
-**365个学习单元，从零基础到可交付的LLM应用。** 原创中文讲解、合成练习与工业案例，参考Datawhale与Maxime Labonne的开源学习路线。
+**365个学习单元，从零基础到可交付的LLM应用。** 正式正文已发布Day001–065，基建知识库已发布01–76讲。 原创中文讲解、合成练习与工业案例，参考Datawhale与Maxime Labonne的开源学习路线。
 
 [进入课程](https://github.com/ZHF33/agent-industry-lab/blob/main/llm-zero-to-one/README.md) · [365个单元计划](https://github.com/ZHF33/agent-industry-lab/blob/main/llm-zero-to-one/PLAN-365.md) · [密钥存放边界](https://github.com/ZHF33/agent-industry-lab/blob/main/llm-zero-to-one/lessons/day-065.md) · [基建知识库](https://github.com/ZHF33/agent-industry-lab/blob/main/knowledge-base/README.md) · [复合齿轮与轴速](https://github.com/ZHF33/agent-industry-lab/blob/main/knowledge-base/76-compound-gears-and-signed-speed.md)
 
