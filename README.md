@@ -122,7 +122,7 @@ Clear inputs and outputs, human review, traceable records, and measurable accept
 
 **365个学习单元，从零基础到可交付的LLM应用。** 原创中文讲解、合成练习与工业案例，参考Datawhale与Maxime Labonne的开源学习路线。
 
-[进入课程](https://github.com/ZHF33/agent-industry-lab/blob/main/llm-zero-to-one/README.md) · [365个单元计划](https://github.com/ZHF33/agent-industry-lab/blob/main/llm-zero-to-one/PLAN-365.md) · [日期字符串解析](https://github.com/ZHF33/agent-industry-lab/blob/main/llm-zero-to-one/lessons/day-039.md) · [基建知识库](https://github.com/ZHF33/agent-industry-lab/blob/main/knowledge-base/README.md) · [等待图与一致快照](https://github.com/ZHF33/agent-industry-lab/blob/main/knowledge-base/50-wait-for-graphs-and-consistent-snapshots.md)
+[进入课程](https://github.com/ZHF33/agent-industry-lab/blob/main/llm-zero-to-one/README.md) · [365个单元计划](https://github.com/ZHF33/agent-industry-lab/blob/main/llm-zero-to-one/PLAN-365.md) · [密钥存放边界](https://github.com/ZHF33/agent-industry-lab/blob/main/llm-zero-to-one/lessons/day-065.md) · [基建知识库](https://github.com/ZHF33/agent-industry-lab/blob/main/knowledge-base/README.md) · [复合齿轮与轴速](https://github.com/ZHF33/agent-industry-lab/blob/main/knowledge-base/76-compound-gears-and-signed-speed.md)
 
 认识模型 → Python与API → 提示设计 → RAG → Agent与工作流 → 数据与微调 → 推理效率 → 评估安全 → 综合作品。
 
